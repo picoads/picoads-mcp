@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "picoads": {
+      "type": "streamable-http",
+      "url": "https://picoads.xyz/mcp"
+    }
+  }
+}
