@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/picoads-picoads-mcp-badge.png)](https://mseep.ai/app/picoads-picoads-mcp)
+
 ```
                                           ░░░░░░░░
                                      ░░▒▒▒▒▓▓▓▓▓▓▒▒░░
